@@ -1,0 +1,10 @@
+{
+  "name": "dummy-dep-git-next-15-1-0",
+  "version": "1.0.0",
+  "description": "Git-only test fixture that depends on next@15.1.0 (not published to npm)",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "next": "15.1.0"
+  }
+}
